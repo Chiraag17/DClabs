@@ -1,0 +1,5 @@
+{
+  "name": "Divide & Conquer Visualizer",
+  "description": "An interactive educational platform for visualizing Divide & Conquer algorithms with recursion trees and complexity analysis.",
+  "requestFramePermissions": []
+}
